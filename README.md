@@ -1,6 +1,6 @@
 <h1 align="center">👋 Hi, I'm Peter Ajimoti</h1>
 <h3 align="center">A Certified Backend Software Engineer</h3>
-<h4 align="center">🌐 <a href="https://peterajimoti.vercel.app">peterajimoti.vercel.app</a></h4>
+<h4 align="center">🌐 <a href="https://peterajimoti.cv">peterajimoti.vercel.app</a></h4>
 
 
 <div align="center">
